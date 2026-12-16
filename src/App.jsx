@@ -55,6 +55,7 @@ function App() {
 
 
             <div className="slide-wrap">
+                <h2 className="Sig">Signature</h2>
                 <Swiper
                     spaceBetween={30}
                     centeredSlides={true}

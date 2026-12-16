@@ -23,7 +23,7 @@ body {
     height: 600px;
     margin-top: 80px;
 
-    background-image: url("/img/image9.jpg");
+    background-image: url("/img/image10.webp");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -38,8 +38,8 @@ body {
     height: 300px;
     background: transparent;
 
-    --swiper-navigation-color: #dfb707;
-    --swiper-pagination-color: #dfb707;
+    --swiper-navigation-color: purple;
+    --swiper-pagination-color: purple;
 }
 
 /* 슬라이드 기본 설정 */
@@ -54,7 +54,7 @@ body {
     background: transparent;
     text-align: center;
     font-size: 18px;
-    color: #dfb707;
+    color: rgb(250, 38, 250);
 }
 
 /* 슬라이드 안쪽 이미지 */
@@ -79,11 +79,19 @@ body {
 /* 이전 / 다음 버튼 */
 .mySwiper .swiper-button-next,
 .mySwiper .swiper-button-prev {
-    color: #dfb707;
+    color: purple;
     transition: 0.3s;
 }
 
 .mySwiper .swiper-button-next:hover,
 .mySwiper .swiper-button-prev:hover {
     color: #ffffff;
+}
+
+.Sig {
+    position: absolute;
+    top: 68%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
 }
