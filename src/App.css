@@ -9,13 +9,20 @@ ul {
 }
 
 body {
+    width: 100%;
+    min-height: 3000px;
+
     background-color: lavender;
     background-image: url("/img/image5.jpg");
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
+    background-attachment: fixed;
 }
 
+#root {
+    background: transparent;
+}
 
 h2 {
     font-size: 50px;
@@ -58,7 +65,7 @@ ul {
     justify-content: center;
     align-items: center;
 
-    margin-top: 50px;
+    margin-top: 30px;
     cursor: pointer;
 
 }
@@ -69,15 +76,34 @@ li {
 }
 
 li:hover {
-    background-color: thistle;
+    color: #fff;
 }
 
 input {
     width: 250px;
     height: 50px;
     border-radius: 30px;
-    padding-left: 30px;
+    padding-left: 40px;
     border: none;
     margin-right: 10px;
+    position: relative;
 
+}
+
+.search-icon {
+    position: absolute;
+    left: 38%;
+    top: 180px;
+    font-size: 20px;
+
+    color: #333333;
+
+    cursor: pointer;
+
+}
+
+.search-icon:hover {
+    color: purple;
+    transform: scale(1.1);
+    transition: 0.3s;
 }

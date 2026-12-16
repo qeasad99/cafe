@@ -1,0 +1,89 @@
+/* 전체 페이지 */
+#app {
+    min-height: 100vh;
+}
+
+html,
+body {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+
+    background-color: lavender;
+    background-image: url("/img/image5.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Swiper 전체 배경 */
+.slide-wrap {
+    width: 100%;
+    height: 600px;
+    margin-top: 80px;
+
+    background-image: url("/img/image9.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+/* Swiper 영역 */
+.mySwiper {
+    width: 100%;
+    height: 300px;
+    background: transparent;
+
+    --swiper-navigation-color: #dfb707;
+    --swiper-pagination-color: #dfb707;
+}
+
+/* 슬라이드 기본 설정 */
+.mySwiper .swiper-slide {
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: transparent;
+    text-align: center;
+    font-size: 18px;
+    color: #dfb707;
+}
+
+/* 슬라이드 안쪽 이미지 */
+.mySwiper .slide-img {
+    width: 100%;
+    height: 100%;
+
+    border-radius: 100%;
+    overflow: hidden;
+
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 슬라이드 글자 */
+.mySwiper .swiper-slide span {
+    position: absolute;
+    z-index: 1;
+}
+
+/* 이전 / 다음 버튼 */
+.mySwiper .swiper-button-next,
+.mySwiper .swiper-button-prev {
+    color: #dfb707;
+    transition: 0.3s;
+}
+
+.mySwiper .swiper-button-next:hover,
+.mySwiper .swiper-button-prev:hover {
+    color: #ffffff;
+}

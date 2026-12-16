@@ -10,15 +10,6 @@ function Menu({ item }) {
             <li>{item.name}</li>
             <li>{item.price}원</li></ul>
 
-
-
-
-
-
-
-
-
-
     )
 }
 export default Menu;
