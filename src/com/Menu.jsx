@@ -3,7 +3,7 @@ function Menu({ item }) {
 
     return (
 
-        <ul> <li><img src={item.img} alt={item.name} /></li>
+        <ul className="all"> <li><img src={item.img} alt={item.name} /></li>
 
             <li>{item.id}.</li>
 

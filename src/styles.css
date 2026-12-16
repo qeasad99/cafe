@@ -19,6 +19,7 @@ body {
 
 /* Swiper 전체 배경 */
 .slide-wrap {
+    position: relative;
     width: 100%;
     height: 600px;
     margin-top: 80px;
@@ -53,16 +54,18 @@ body {
 
     background: transparent;
     text-align: center;
-    font-size: 18px;
-    color: rgb(250, 38, 250);
+    font-size: 26px;
+    font-weight: bold;
+
 }
 
 /* 슬라이드 안쪽 이미지 */
 .mySwiper .slide-img {
-    width: 100%;
-    height: 100%;
+    width: 300px;
+    height: 300px;
 
-    border-radius: 100%;
+
+    border-radius: 50%;
     overflow: hidden;
 
     background-size: contain;
@@ -74,6 +77,8 @@ body {
 .mySwiper .swiper-slide span {
     position: absolute;
     z-index: 1;
+    color: #F1DDBB;
+
 }
 
 /* 이전 / 다음 버튼 */
@@ -90,8 +95,9 @@ body {
 
 .Sig {
     position: absolute;
-    top: 68%;
+    top: 10px;
     left: 50%;
-    transform: translate(-50%, -50%);
+    transform: translateX(-50%);
+    z-index: 10;
 
 }
